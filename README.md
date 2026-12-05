@@ -1,9 +1,9 @@
-# CATURDAY HQ
+# CATURDAY HQ — Cartoon Studio
 
 Six days belong to humans. Saturday belongs to cats.
 
-## Start locally
-Requires Node.js 20+. No third-party dependencies.
+## Local development
+Node.js 20+; zero package dependencies.
 
 ```sh
 npm test
@@ -12,11 +12,11 @@ npm start
 ```
 Open http://localhost:3000.
 
-## Configure the launch
-Edit public/config.js (mint, twitter, telegram), or set all desired public build variables on Render: TOKEN_MINT, TWITTER_URL, TELEGRAM_URL. If any of these environment variables are supplied they replace the config file values for the build. An empty mint disables Copy and Buy. The Buy link opens Pump.fun for the configured mint; it does not execute transactions or request custody. Verify the actual coin exists before publishing a mint.
+## Launch configuration
+Edit `public/config.js` or set individual Render build environment variables: `TOKEN_MINT`, `TWITTER_URL`, `TELEGRAM_URL`, `DISCORD_URL`, `YOUTUBE_URL`. The build merges provided variables with the repository configuration and rejects invalid values. Never publish private keys or secrets. Until a valid official Solana mint is provided, Buy and Copy remain disabled and market values are blank. The Buy button links to Pump.fun; it does not execute a trade. A valid public key is not proof of an existing token. Verify the mint independently.
 
 ## Render
-Static site; build command: npm test && npm run build; publish directory: dist.
+Existing Static Site: build command `npm test && npm run build`; publish path `dist`. The `main` branch deploys automatically. No runtime server required. `npm start` is for local preview.
 
-## Scope
-UTC Saturday timer, browser-local callsign and missions, canvas meme export, browser-local gallery (8 images), external X search links, and scripted editorial guide. No live X API, global leaderboard, generative AI, on-chain data or wallet integration. Original SVG illustrations, responsive layout and reduced-motion support. No external asset dependencies.
+## Features and scope
+Responsive cartoon artwork; UTC countdown; Phantom connection (public address only, no signing); live DEX Screener price/market cap/24h volume/change for the matching most-liquid Solana pair; local callsign and missions; canvas meme PNG export; private browser gallery; live X search links; scripted editorial guide. No simulated market statistics, global leaderboard, paid X API, generative AI, or custody. No holder count is fabricated; the market API does not supply it. Illustrations are optimized raster assets extracted from the generated brand and mockup artwork; CSS supplies lighting and motion, not a rigged 3D model.
