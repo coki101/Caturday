@@ -1,0 +1,11 @@
+/* Gold vector symbols, icon layout and social availability. */
+#homeView .landing-icon{width:100%;height:auto;fill:#ffbd19;stroke:#ffed8e;stroke-width:.7;filter:drop-shadow(0 2px 0 #e2790b) drop-shadow(0 0 5px #ff9800a0)}
+#homeView .metric-icon{width:2.75vw;min-width:2.75vw;display:inline-flex;align-items:center}
+#homeView .community h2 span{display:inline-flex;vertical-align:middle;width:2.55vw;margin-right:5px}
+#homeView .hero-copy .actions .landing-icon,.button-icon{width:1.65em;height:1.65em;flex-shrink:0;fill:currentColor;stroke:none;filter:none}
+#homeView .hero-copy .actions .purple .landing-icon{fill:#fff1ff;stroke:#fff}
+.header .button-icon{width:1.3em;height:1.3em}
+#homeView .hero h1 em .paw-letter:after{left:22%;top:39%;width:50%;height:37%}
+#homeView .feature:nth-child(4) p{font-size:1.02vw;line-height:1.17}
+#homeView .socials [hidden]{display:none!important}
+@media(max-width:760px){#homeView .metric-icon{width:25px;min-width:25px}#homeView .community h2 span{width:27px}#homeView .hero-copy .actions .landing-icon,.button-icon{width:1.3em;height:1.3em}#homeView .feature:nth-child(4) p{font-size:11px}}
